@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: alshams-iep-server
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: SERVER_SECRET
+        generateValue: true
+      - key: DATA_FILE
+        value: /tmp/alshams-data.json
